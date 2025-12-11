@@ -6,7 +6,7 @@
 #heading{
     text-align: center;
     font-family: Boldonse;
-    color:color-mix(in hsl shorter hue, grey 40%, rgb(255, 255, 255) 40%);
+    color:#F8FAFC;
     font-size: xxx-large;
     margin: 5px;
     margin-bottom: 0px;
@@ -14,23 +14,65 @@
 #sub{
     text-align: center;
     font-family: Boldonse;
-    color:color-mix(in hsl shorter hue, grey 60%, rgb(255, 255, 255) 40%);
+    color: #A78BFA;
     margin-top: 0px;
     font-size: larger;
 }
-#headbar{
-    background-color: rgb(31, 31, 31);
+header{
+    position: sticky;
+    background-color: #1E293B;
     margin-left: 0px;
     margin-right: 0px;
+    padding-bottom: 5px;
+    z-index: 10000;
 }
 html{
-    background-color: rgb(57, 57, 57);
+    background-color: #0F172A;
 }
 #content{
     text-align: left;
     font-family: Boldonse;
-    color:color-mix(in hsl shorter hue, grey 60%, rgb(255, 255, 255) 40%);
-    margin-top: 200px;
+    color: #CBD5E1;
     margin-left: 70px;
     margin-right: 70px;
+}
+button{
+    border-radius: 8px;
+    height: 50px;
+    font-size: large;
+    margin: 20px 20px 20px 20px;
+    background-color: #A259FF;
+    font-family: Boldonse;
+    color: #FFFFFF;
+    padding-left: 10px;
+    padding-right: 10px;
+    box-shadow: 0px 4px 12px rgba(162, 89, 255, 0.4);
+}
+footer{
+    background-color: #1E293B;
+    margin-left: 0px;
+    margin-right: 0px;
+    padding-top: 10pxpx;
+    padding-bottom: 10px;
+    font-family: Boldonse;
+    color: #E0E0E0;
+}
+nav{
+    text-align: center;
+    font-family: Boldonse;
+    display: flex;
+    gap: 50px;
+    color: #A78BFA;
+    justify-content: center;
+    align-items: center;
+}
+nav > a:hover{
+    color: #7a37d1;
+}
+a {
+  text-decoration: none;
+  color: #A78BFA;
+}
+button:hover{
+    background-color: #7a37d1;
 }
