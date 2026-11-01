@@ -3,12 +3,16 @@
   font-weight: 400;
   font-style: normal;
 }
+body{
+    margin: 0;
+}
 #heading{
-    text-align: center;
+    
     font-family: Boldonse;
     color:#F8FAFC;
-    font-size: xxx-large;
+    font-size: xx-large;
     margin: 5px;
+    margin-top: 0px;
     margin-bottom: 0px;
 }
 #sub{
@@ -19,15 +23,27 @@
     font-size: larger;
 }
 header{
+    display: flex;
+    flex-direction: column;
+    align-items: normal;
     position: sticky;
+    top: 0;
     background-color: #1E293B;
-    margin-left: 0px;
-    margin-right: 0px;
+    background-image: linear-gradient(to bottom right, #1c1e20, #2f2d39);
+    margin: 0;
     padding-bottom: 5px;
     z-index: 10000;
 }
+.logo-heading{
+    display: flex;
+    align-items: center;
+}
 html{
+    margin: 0;
+    padding: 0;
+    width: 100%;
     background-color: #0F172A;
+    background-image: linear-gradient(to bottom right, #1c1e20, #2f2d39);
 }
 #content{
     text-align: left;
@@ -36,35 +52,53 @@ html{
     margin-left: 70px;
     margin-right: 70px;
 }
-button{
-    border-radius: 8px;
+#login{
+    border-radius: 100px;
+    height: 50px;
+    font-size: large;
+    margin-top: 0;
+    margin-left: auto;
+    background-color: #A259FF;
+    font-family: Boldonse;
+    color: #FFFFFF;
+    padding-left: 20px;
+    padding-right: 20px;
+    box-shadow: 0px 4px 12px rgba(162, 89, 255, 0.4);
+    background-image: linear-gradient(to bottom right, #A259FF, #710bf7);
+}
+#convert{
+    border-radius: 100px;
     height: 50px;
     font-size: large;
     margin: 20px 20px 20px 20px;
     background-color: #A259FF;
     font-family: Boldonse;
     color: #FFFFFF;
-    padding-left: 10px;
-    padding-right: 10px;
+    padding-left: 20px;
+    padding-right: 20px;
+    padding-top: 5px;
     box-shadow: 0px 4px 12px rgba(162, 89, 255, 0.4);
+    background-image: linear-gradient(to bottom right, #A259FF, #710bf7);
 }
 footer{
     background-color: #1E293B;
+    background-image: -moz-linear-gradient(to bottom right, #1E293B, #A78BFA);
     margin-left: 0px;
     margin-right: 0px;
     padding-top: 10pxpx;
     padding-bottom: 10px;
     font-family: Boldonse;
     color: #E0E0E0;
+    margin-bottom: 30px;
+    bottom: 10px
 }
 nav{
-    text-align: center;
     font-family: Boldonse;
     display: flex;
     gap: 50px;
     color: #A78BFA;
-    justify-content: center;
     align-items: center;
+    margin-left: 1rem;
 }
 nav > a:hover{
     color: #7a37d1;
@@ -75,4 +109,8 @@ a {
 }
 button:hover{
     background-color: #7a37d1;
+}
+#copyright
+{
+    padding: 20px;
 }

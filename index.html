@@ -1,50 +1,17 @@
-<!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="stylesheet" href="style.css">
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Boldonse&display=swap" rel="stylesheet">
-    <link rel="icon" href="./listify-logo.png">
-    <title>Listify - Home</title>
-    
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Boldonse&display=swap" rel="stylesheet">
+  <link rel="icon" href="./listify-logo.png">
+  <title>Listify - Home</title>
+  <link rel="icon" href="../Assets/listify-logo.png">
 </head>
-<body style="text-align: center;">
-    <header>
-        <img src="listify-logo.png" alt="listify-logo" style="width: 50px; height: 50px; text-wrap: right; display: inline-block;">
-        <h1 id="heading" style="display: inline-block;">Listify</h1>
-        <p id="sub">Your one-stop destination for playlist conversion</p>
-        <nav>
-            <a href="">Convert</a>
-            <a href="">About</a>
-            <a href="">Contact</a>
-        </nav>
-    </header>
-        <div id="content">
-        <p>Easily convert ANY Spotify playlist to a YouTube Music playlist and vice versa, along with a list of the songs that couldn't be found on the platform.<br>
-        <h2 style="color: #A78BFA;">Why use Listify:</h2>
-        <ul>
-            <li>Speed and convenience — Listify helps you transfer your playlists to other platforms with blazing-fast speed.</li><br>
-            <li>Security — Listify NEVER stores your login credentials. Convert playlists freely without worrying about hackers stealing your data &lt;3</li><br>
-            <li>Downloadable .txt file containing the names of the songs that couldn't be found during conversion.</li><br>
-        </ul>
-        </p>
-    </div>
-    <button>Spotify -> YouTube</button> <button>YouTube -> Spotify</button>
-    <footer>
-        <h2 style="text-align: left; margin-left: 20px; padding-top: 20px;">Contact Me</h2>
-        <form action="" style="text-align: left; margin-left: 20px; font-size: small;">
-            <label for="fname">Full Name</label><br>
-            <input type="text" name="fname" id="fname" style="width: 200px;"><br><br>
-            <label for="email">Email Address<span style="color: red;">*</span></label><br>
-            <input type="email" name="email" id="email"><br><br>
-            <label for="comment">Comment<span style="color: red;">*</span></label><br>
-            <input type="text" name="comment" id="comment" style="width: 500px; height: 200px;"><br>
-            <button type="submit" style="text-align: inherit; margin-left: 0px; width: fit-content; font-size: small; height: 30px;">Submit</button>
-        </form>
-        <p>Copyright &copy Reserved, not affiliated with Spotify and YouTube</p>
-    </footer>
-</body>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/Frontend/main.tsx"></script>
+  </body>
 </html>
